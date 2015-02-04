@@ -34,7 +34,7 @@ Clicks the mouse.
 
 **Examples**
 
-```
+```JavaScript
 var robot = require("robotjs");
 
 robot.mouseClick();
@@ -50,7 +50,7 @@ Toggles mouse button.
 
 **Examples**
 
-```
+```JavaScript
 var robot = require("robotjs");
 
 robot.mouseToggle("down");
@@ -72,7 +72,7 @@ Returns an object with keys x and y.
 
 **Examples**
 
-```
+```JavaScript
 var robot = require("robotjs");
 
 var mouse=robot.getMousePos();
@@ -90,6 +90,4 @@ Gets the pixel color at x, y.
 **Return**
 
 Returns the hex color code of the pixel at x, y. 
-
-
 

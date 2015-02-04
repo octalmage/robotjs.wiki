@@ -30,7 +30,7 @@ Moves mouse to x, y human like.
 Clicks the mouse. 
 
 **Arguments**
-* `button` - Support "left" or "right". Defaults to "left".
+* `button` - Support "left", "right", or "middle". Defaults to "left".
 
 **Examples**
 
@@ -46,7 +46,7 @@ Toggles mouse button.
 
 **Arguments**
 * `down` - Accepts "down" or "up". Defaults to "down". 
-* `button` - Support "left" or "right". Defaults to "left".
+* `button` - Support "left", "right", or "middle". Defaults to "left".
 
 **Examples**
 

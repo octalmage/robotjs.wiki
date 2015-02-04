@@ -1,0 +1,95 @@
+# Mouse
+
+## `moveMouse(x, y)`
+
+Moves mouse to x, y instantly. 
+
+**Arguments**
+* `x`
+* `y`
+
+**Examples**
+
+```JavaScript
+var robot = require("robotjs");
+
+//Move the mouse to 100, 100 on the screen. 
+robot.moveMouse(100, 100);
+```
+
+## `moveMouseSmooth(x, y)`
+
+Moves mouse to x, y human like. 
+
+**Arguments**
+* `x`
+* `y`
+
+## `mouseClick(button="left")`
+
+Clicks the mouse. 
+
+**Arguments**
+* `button` - Support "left" or "right". Defaults to "left".
+
+**Examples**
+
+```
+var robot = require("robotjs");
+
+robot.mouseClick();
+```
+
+## `mouseToggle(down="down", button="left")`
+
+Toggles mouse button. 
+
+**Arguments**
+* `down` - Accepts "down" or "up". Defaults to "down". 
+* `button` - Support "left" or "right". Defaults to "left".
+
+**Examples**
+
+```
+var robot = require("robotjs");
+
+robot.mouseToggle("down");
+
+setTimeout(function()
+{
+    robot.mouseToggle("up");
+
+}, 2000);
+```
+
+## `getMousePos()`
+
+Gets the mouse coordinates. 
+
+**Return**
+
+Returns an object with keys x and y. 
+
+**Examples**
+
+```
+var robot = require("robotjs");
+
+var mouse=robot.getMousePos();
+console.log("Mouse is at x:" + mouse.x + " y:" + mouse.y);
+```
+
+## `getPixelColor(x, y)`
+
+Gets the pixel color at x, y. 
+
+**Arguments**
+* `x`
+* `y`
+
+**Return**
+
+Returns the hex color code of the pixel at x, y. 
+
+
+

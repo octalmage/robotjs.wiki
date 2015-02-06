@@ -6,7 +6,7 @@ Press a single key.
 
 **Arguments**
 
-* key - Accepts backspace, enter, up, down, left, right, escape, delete, home, end, pageup, and pagedown. 
+* `key` - Accepts backspace, enter, up, down, left, right, escape, delete, home, end, pageup, and pagedown. 
 
 # Mouse
 

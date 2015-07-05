@@ -1,5 +1,7 @@
 #Linux
 
+##Ubuntu
+
 node-gyp build will fail without these headers present:
 
 `sudo apt-get install libxtst-dev`

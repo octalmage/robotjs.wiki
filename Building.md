@@ -2,10 +2,9 @@
 
 ##Ubuntu
 
-node-gyp build will fail without these headers present:
+node-gyp build will fail without these some headers present, you can install with:
 
-`sudo apt-get install libxtst-dev`
-`sudo apt-get install libpng-dev`
+`sudo apt-get install libxtst-dev libpng-dev`
 
 #Mac
 

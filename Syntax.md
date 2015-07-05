@@ -105,7 +105,7 @@ Returns the hex color code of the pixel at x, y.
 
 ## `getScreenSize()`
 
-Getd the screen width and height.
+Gets the screen width and height.
 
 **Return**
 

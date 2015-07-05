@@ -101,3 +101,13 @@ Gets the pixel color at x, y.
 
 Returns the hex color code of the pixel at x, y. 
 
+# Screen
+
+## `getScreenSize()`
+
+Getd the screen width and height.
+
+**Return**
+
+Returns an object with `.width` and `.height`.
+

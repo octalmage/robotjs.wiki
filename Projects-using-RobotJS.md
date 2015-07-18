@@ -1,3 +1,10 @@
 Here's a list of projects using RobotJS. Please feel free to add your project below! 
 
 ## Projects
+
+### [ScreenCat](https://github.com/maxogden/screencat)
+
+ScreenCat is an open source screen sharing + remote collaboration application, currently only for Mac OS. You can share your desktop with someone else while letting them share your mouse and keyboard remotely.
+
+![](https://github.com/maxogden/screencat/raw/master/img/screenshot.png)
+

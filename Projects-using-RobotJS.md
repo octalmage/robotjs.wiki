@@ -14,3 +14,8 @@ Control Netflix with your Pebble Smartwatch.
 
 ![](https://cloudup.com/cf1BB0VrJU4+)
 
+### [WebbyMouse](https://github.com/gasolin/webbymouse)
+
+Air Mouse and touchpad built with web technologies.
+
+![](https://cloudup.com/cGnQii5s9PW+)

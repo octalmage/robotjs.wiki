@@ -8,3 +8,9 @@ ScreenCat is an open source screen sharing + remote collaboration application, c
 
 ![](https://github.com/maxogden/screencat/raw/master/img/screenshot.png)
 
+### [PebbleFlix](http://octalmage.github.io/PebbleFlix/)
+
+Control Netflix with your Pebble Smartwatch.
+
+![](https://cloudup.com/cf1BB0VrJU4+)
+

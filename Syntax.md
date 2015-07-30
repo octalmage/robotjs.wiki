@@ -8,6 +8,13 @@ Press a single key.
 
 * `key` - Accepts backspace, enter, up, down, left, right, escape, delete, home, end, pageup, and pagedown. 
 
+## `typeString(string)`
+
+**Arguments**
+
+* `string` - the string to send
+
+
 # Mouse
 
 ## `moveMouse(x, y)`

@@ -1,3 +1,20 @@
+# Functions
+* Keyboard
+  * [keyTap](https://github.com/octalmage/robotjs/wiki/Syntax#keytapkey)
+  * [keyToggle](https://github.com/octalmage/robotjs/wiki/Syntax#keytogglekey-modifier)
+  * [typeString](https://github.com/octalmage/robotjs/wiki/Syntax#typestringstring)
+* Mouse
+  * [moveMouse](https://github.com/octalmage/robotjs/wiki/Syntax#movemousex-y)
+  * [moveMouseSmooth](https://github.com/octalmage/robotjs/wiki/Syntax#movemousesmoothx-y)
+  * [mouseClick](https://github.com/octalmage/robotjs/wiki/Syntax#mouseclickbutton)
+  * [mouseToggle](https://github.com/octalmage/robotjs/wiki/Syntax#mousetoggledown-button)
+  * [getMousePos](https://github.com/octalmage/robotjs/wiki/Syntax#getmousepos)
+* Screen
+  * [getPixelColor](https://github.com/octalmage/robotjs/wiki/Syntax#getpixelcolorx-y)
+  * [getScreenSize](https://github.com/octalmage/robotjs/wiki/Syntax#getscreensize)
+
+----
+
 # Keyboard
 
 ## `keyTap(key)`

@@ -8,7 +8,7 @@ Press a single key.
 
 * `key` - Accepts backspace, enter, up, down, left, right, escape, delete, home, end, pageup, and pagedown. 
 
-## `keyToggle(key, modifier = "")`
+## `keyToggle(key, modifier)`
 
 Press a single key. 
 
@@ -51,7 +51,7 @@ Moves mouse to x, y human like.
 * `x`
 * `y`
 
-## `mouseClick(button = "left")`
+## `mouseClick(button)`
 
 Clicks the mouse. 
 
@@ -66,7 +66,7 @@ var robot = require("robotjs");
 robot.mouseClick();
 ```
 
-## `mouseToggle(down = "down", button = "left")`
+## `mouseToggle(down, button)`
 
 Toggles mouse button. 
 

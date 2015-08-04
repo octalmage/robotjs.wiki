@@ -105,6 +105,8 @@ var mouse=robot.getMousePos();
 console.log("Mouse is at x:" + mouse.x + " y:" + mouse.y);
 ```
 
+# Screen
+
 ## `getPixelColor(x, y)`
 
 Gets the pixel color at x, y. 
@@ -116,8 +118,6 @@ Gets the pixel color at x, y.
 **Return**
 
 Returns the hex color code of the pixel at x, y. 
-
-# Screen
 
 ## `getScreenSize()`
 

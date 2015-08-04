@@ -71,8 +71,8 @@ robot.mouseClick();
 Toggles mouse button. 
 
 **Arguments**
-* `down` - Accepts "down" or "up". Defaults to "down". 
-* `button` - Support "left", "right", or "middle". Defaults to "left".
+* `down` (optional) - Accepts "down" or "up". Defaults to "down". 
+* `button` (optional) - Support "left", "right", or "middle". Defaults to "left".
 
 **Examples**
 

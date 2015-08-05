@@ -68,12 +68,13 @@ Moves mouse to x, y human like.
 * `x`
 * `y`
 
-## `mouseClick(button)`
+## `mouseClick(button, double)`
 
 Clicks the mouse. 
 
 **Arguments**
-* `button` (optional) - Support "left", "right", or "middle". Defaults to "left".
+* `button` (optional) - Accepts left, right, or middle. Defaults to left.
+* `double` (optional) - Set to true to perform a double click. Defaults to false.
 
 **Examples**
 
@@ -88,8 +89,8 @@ robot.mouseClick();
 Toggles mouse button. 
 
 **Arguments**
-* `down` (optional) - Accepts "down" or "up". Defaults to "down". 
-* `button` (optional) - Support "left", "right", or "middle". Defaults to "left".
+* `down` (optional) - Accepts down or up. Defaults to down. 
+* `button` (optional) - Accepts left, right, or middle. Defaults to left.
 
 **Examples**
 

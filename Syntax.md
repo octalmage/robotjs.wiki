@@ -6,7 +6,7 @@
 * Mouse
   * [moveMouse](https://github.com/octalmage/robotjs/wiki/Syntax#movemousex-y)
   * [moveMouseSmooth](https://github.com/octalmage/robotjs/wiki/Syntax#movemousesmoothx-y)
-  * [mouseClick](https://github.com/octalmage/robotjs/wiki/Syntax#mouseclickbutton)
+  * [mouseClick](https://github.com/octalmage/robotjs/wiki/Syntax#mouseclickbutton-double)
   * [mouseToggle](https://github.com/octalmage/robotjs/wiki/Syntax#mousetoggledown-button)
   * [getMousePos](https://github.com/octalmage/robotjs/wiki/Syntax#getmousepos)
 * Screen

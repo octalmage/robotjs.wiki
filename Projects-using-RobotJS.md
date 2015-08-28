@@ -19,3 +19,15 @@ Control Netflix with your Pebble Smartwatch.
 Air Mouse and touchpad built with web technologies.
 
 ![](https://cloudup.com/cGnQii5s9PW+)
+
+### [Lull](https://github.com/octalmage/lull)
+
+Automatically mute Hulu ads.
+
+![](https://cldup.com/pGvoFTJpNL.png)
+
+### [PixelColor](https://github.com/octalmage/pixelcolor)
+
+Get pixel color from screen.
+
+![](https://cloudup.com/iHaL0V9oyLk+)

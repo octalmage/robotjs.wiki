@@ -24,7 +24,7 @@ Air Mouse and touchpad built with web technologies.
 
 Automatically mute Hulu ads.
 
-![](https://cldup.com/pGvoFTJpNL.png)
+![](https://cloudup.com/cV_wDV47wMe+)
 
 ### [PixelColor](https://github.com/octalmage/pixelcolor)
 

@@ -1,4 +1,4 @@
-# Functions
+# Methods
 * Keyboard
   * [keyTap](https://github.com/octalmage/robotjs/wiki/Syntax#keytapkey)
   * [keyToggle](https://github.com/octalmage/robotjs/wiki/Syntax#keytogglekey-modifier)
@@ -17,7 +17,7 @@
 
 # Keyboard
 
-## `keyTap(key)`
+## `.keyTap(key)`
 
 Press a single key. 
 
@@ -25,7 +25,7 @@ Press a single key.
 
 * `key` - Accepts backspace, enter, up, down, left, right, escape, delete, home, end, pageup, and pagedown. 
 
-## `keyToggle(key, modifier)`
+## `.keyToggle(key, modifier)`
 
 Press a single key. 
 
@@ -34,7 +34,7 @@ Press a single key.
 * `key` - Accepts backspace, enter, up, down, left, right, escape, delete, home, end, pageup, and pagedown. 
 * `modifier` (optional) - Accepts alt, command (win), control, and shift. 
 
-## `typeString(string)`
+## `.typeString(string)`
 
 **Arguments**
 
@@ -43,7 +43,7 @@ Press a single key.
 
 # Mouse
 
-## `moveMouse(x, y)`
+## `.moveMouse(x, y)`
 
 Moves mouse to x, y instantly. 
 
@@ -60,7 +60,7 @@ var robot = require("robotjs");
 robot.moveMouse(100, 100);
 ```
 
-## `moveMouseSmooth(x, y)`
+## `.moveMouseSmooth(x, y)`
 
 Moves mouse to x, y human like. 
 
@@ -68,7 +68,7 @@ Moves mouse to x, y human like.
 * `x`
 * `y`
 
-## `mouseClick(button, double)`
+## `.mouseClick(button, double)`
 
 Clicks the mouse. 
 
@@ -84,7 +84,7 @@ var robot = require("robotjs");
 robot.mouseClick();
 ```
 
-## `mouseToggle(down, button)`
+## `.mouseToggle(down, button)`
 
 Toggles mouse button. 
 
@@ -106,7 +106,7 @@ setTimeout(function()
 }, 2000);
 ```
 
-## `getMousePos()`
+## `.getMousePos()`
 
 Gets the mouse coordinates. 
 
@@ -119,7 +119,7 @@ Returns an object with keys x and y.
 ```JavaScript
 var robot = require("robotjs");
 
-var mouse=robot.getMousePos();
+var mouse = robot.getMousePos();
 console.log("Mouse is at x:" + mouse.x + " y:" + mouse.y);
 ```
 
@@ -137,7 +137,7 @@ Gets the pixel color at x, y.
 
 Returns the hex color code of the pixel at x, y. 
 
-## `getScreenSize()`
+## `.getScreenSize()`
 
 Gets the screen width and height.
 

@@ -125,7 +125,7 @@ console.log("Mouse is at x:" + mouse.x + " y:" + mouse.y);
 
 # Screen
 
-## `getPixelColor(x, y)`
+## `.getPixelColor(x, y)`
 
 Gets the pixel color at x, y. 
 

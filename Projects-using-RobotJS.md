@@ -8,6 +8,12 @@ ScreenCat is an open source screen sharing + remote collaboration application, c
 
 ![](https://github.com/maxogden/screencat/raw/master/img/screenshot.png)
 
+### [Leap Gamepad](https://github.com/rhansby/leap-gamepad)
+
+We wanted to create a fun and immersive way of playing first person shooter games. We chose to use the Leap Motion to interpret natural gestures and movements as game commands to add a bit of extra fun to an existing game!
+
+![](http://img.youtube.com/vi/DYLsE7Klp_I/0.jpg)
+
 ### [PebbleFlix](http://octalmage.github.io/PebbleFlix/)
 
 Control Netflix with your Pebble Smartwatch.

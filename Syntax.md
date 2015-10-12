@@ -31,7 +31,7 @@ Press a single key.
 
 **Arguments**
 
-* `key` - Accepts backspace, enter, up, down, left, right, escape, delete, home, end, pageup, and pagedown. 
+* `key` - Accepts backspace, enter, up, down, left, right, escape, delete, home, end, pageup, pagedown, and a-z. 
 * `modifier` (optional) - Accepts alt, command (win), control, and shift. 
 
 ## `.typeString(string)`

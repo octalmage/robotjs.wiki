@@ -1,7 +1,7 @@
 # Methods
 * Keyboard
   * [keyTap](https://github.com/octalmage/robotjs/wiki/Syntax#keytapkey)
-  * [keyToggle](https://github.com/octalmage/robotjs/wiki/Syntax#keytogglekey-modifier)
+  * [keyToggle](https://github.com/octalmage/robotjs/wiki/Syntax#keytogglekey-down-modifier)
   * [typeString](https://github.com/octalmage/robotjs/wiki/Syntax#typestringstring)
 * Mouse
   * [moveMouse](https://github.com/octalmage/robotjs/wiki/Syntax#movemousex-y)

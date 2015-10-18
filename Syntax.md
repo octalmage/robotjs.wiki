@@ -9,7 +9,7 @@
   * [mouseClick](https://github.com/octalmage/robotjs/wiki/Syntax#mouseclickbutton-double)
   * [mouseToggle](https://github.com/octalmage/robotjs/wiki/Syntax#mousetoggledown-button)
   * [getMousePos](https://github.com/octalmage/robotjs/wiki/Syntax#getmousepos)
-  * [scrollMouse](https://github.com/octalmage/robotjs/wiki/Syntax/_edit#scrollmousemagnitude-direction)
+  * [scrollMouse](https://github.com/octalmage/robotjs/wiki/Syntax/#scrollmousemagnitude-direction)
 * Screen
   * [getPixelColor](https://github.com/octalmage/robotjs/wiki/Syntax#getpixelcolorx-y)
   * [getScreenSize](https://github.com/octalmage/robotjs/wiki/Syntax#getscreensize)

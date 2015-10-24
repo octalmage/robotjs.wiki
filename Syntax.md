@@ -1,9 +1,11 @@
 # Methods
 * Keyboard
+  * [setKeyboardDelay](https://github.com/octalmage/robotjs/wiki/Syntax#setkeyboarddelayms)
   * [keyTap](https://github.com/octalmage/robotjs/wiki/Syntax#keytapkey)
   * [keyToggle](https://github.com/octalmage/robotjs/wiki/Syntax#keytogglekey-down-modifier)
   * [typeString](https://github.com/octalmage/robotjs/wiki/Syntax#typestringstring)
 * Mouse
+  * [setMouseDelay](https://github.com/octalmage/robotjs/wiki/Syntax#setmousedelayms)
   * [moveMouse](https://github.com/octalmage/robotjs/wiki/Syntax#movemousex-y)
   * [moveMouseSmooth](https://github.com/octalmage/robotjs/wiki/Syntax#movemousesmoothx-y)
   * [mouseClick](https://github.com/octalmage/robotjs/wiki/Syntax#mouseclickbutton-double)
@@ -17,6 +19,14 @@
 ----
 
 # Keyboard
+
+## `.setKeyboardDelay(ms)`
+
+Sets the delay in milliseconds to sleep after a keyboard event. This is 10ms by default.
+
+**Arguments**
+
+* `ms` - Time to sleep in milliseconds. 
 
 ## `.keyTap(key)`
 
@@ -44,6 +54,14 @@ Hold down or release a key.
 
 
 # Mouse
+
+## `.setMouseDelay(ms)`
+
+Sets the delay in milliseconds to sleep after a mouse event. This is 10ms by default.
+
+**Arguments**
+
+* `ms` - Time to sleep in milliseconds. 
 
 ## `.moveMouse(x, y)`
 

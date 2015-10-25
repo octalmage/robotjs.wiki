@@ -151,6 +151,19 @@ Scrolls the mouse either up or down.
 * `magnitude` - The amount to scroll. 
 * `direction` - Accepts down or up. 
 
+**Examples**
+
+```JavaScript
+var robot = require("robotjs");
+
+robot.scrollMouse(50, "up");
+
+setTimeout(function()
+{
+    robot.scrollMouse(50, "down");
+}, 2000);
+```
+
 # Screen
 
 ## `.getPixelColor(x, y)`

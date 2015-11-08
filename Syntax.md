@@ -1,7 +1,7 @@
 # Methods
 * Keyboard
   * [setKeyboardDelay](https://github.com/octalmage/robotjs/wiki/Syntax#setkeyboarddelayms)
-  * [keyTap](https://github.com/octalmage/robotjs/wiki/Syntax#keytapkey)
+  * [keyTap](https://github.com/octalmage/robotjs/wiki/Syntax#keytapkey-modifier)
   * [keyToggle](https://github.com/octalmage/robotjs/wiki/Syntax#keytogglekey-down-modifier)
   * [typeString](https://github.com/octalmage/robotjs/wiki/Syntax#typestringstring)
 * Mouse

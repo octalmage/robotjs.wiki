@@ -28,13 +28,14 @@ Sets the delay in milliseconds to sleep after a keyboard event. This is 10ms by 
 
 * `ms` - Time to sleep in milliseconds. 
 
-## `.keyTap(key)`
+## `.keyTap(key, modifier)`
 
 Press a single key. 
 
 **Arguments**
 
-* `key` - Accepts backspace, enter, up, down, left, right, escape, delete, home, end, pageup, and pagedown. 
+* `key` - Accepts backspace, enter, up, down, left, right, escape, delete, home, end, pageup, pagedown, and a-z. 
+* `modifier` (optional) - Accepts alt, command (win), control, and shift. 
 
 ## `.keyToggle(key, down, modifier)`
 

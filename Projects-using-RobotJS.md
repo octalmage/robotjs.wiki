@@ -37,3 +37,10 @@ Automatically mute Hulu ads.
 Get pixel color from screen.
 
 ![](https://cloudup.com/iHaL0V9oyLk+)
+
+### [Remote Control Server](https://github.com/jeremija/remote-control-server)
+
+Remote control your PC from your web browser on your other PC or mobile device.
+
+<img src="http://i.imgur.com/38MzUIg.png" width="400px">
+<img src="http://i.imgur.com/cn1IUK8.png" width="400px">

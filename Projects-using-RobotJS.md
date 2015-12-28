@@ -44,3 +44,9 @@ Remote control your PC from your web browser on your other PC or mobile device.
 
 <img src="http://i.imgur.com/38MzUIg.png" width="300px">
 <img src="http://i.imgur.com/cn1IUK8.png" width="300px">
+
+### [IAMDinosaur](https://github.com/ivanseidel/IAMDinosaur)
+
+A simple artificial intelligence to teach Google Chrome's offline dinosaur to jump cactus, using Neural Networks and a simple Genetic Algorithm.
+
+![](https://cldup.com/iQVDFqpUTn.png)

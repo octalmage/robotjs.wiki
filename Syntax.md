@@ -4,6 +4,7 @@
   * [keyTap](https://github.com/octalmage/robotjs/wiki/Syntax#keytapkey-modifier)
   * [keyToggle](https://github.com/octalmage/robotjs/wiki/Syntax#keytogglekey-down-modifier)
   * [typeString](https://github.com/octalmage/robotjs/wiki/Syntax#typestringstring)
+  * [typeStringDelayed](https://github.com/octalmage/robotjs/wiki/Syntax#typestringdelayedstring-cpm)
 * Mouse
   * [setMouseDelay](https://github.com/octalmage/robotjs/wiki/Syntax#setmousedelayms)
   * [moveMouse](https://github.com/octalmage/robotjs/wiki/Syntax#movemousex-y)
@@ -51,7 +52,14 @@ Hold down or release a key.
 
 **Arguments**
 
-* `string` - the string to send
+* `string` - The string to send.
+
+## `.typeStringDelayed(string, cpm)`
+
+**Arguments**
+
+* `string` - The string to send.
+* `cpm` - Characters per minute.
 
 
 # Mouse

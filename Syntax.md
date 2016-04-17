@@ -217,7 +217,7 @@ Returns a [bitmap](https://github.com/octalmage/robotjs/wiki/Syntax#bitmap) obje
 
 # Bitmap
 
-This is an object returned by [screen.capture](https://github.com/octalmage/robotjs/wiki/Syntax#screencapture). 
+This is an object returned by [screen.capture](https://github.com/octalmage/robotjs/wiki/Syntax#screencapture).
 
 ## Properties
 
@@ -240,7 +240,7 @@ Gets the pixel color at x, y of a bitmap.
 
 Returns the hex color code of the pixel at x, y. 
 
-** Examples 
+**Examples**
 
 ```JavaScript
 var robot = require("robotjs");

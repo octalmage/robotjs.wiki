@@ -16,6 +16,10 @@
 * Screen
   * [getPixelColor](https://github.com/octalmage/robotjs/wiki/Syntax#getpixelcolorx-y)
   * [getScreenSize](https://github.com/octalmage/robotjs/wiki/Syntax#getscreensize)
+  * [screen.capture](https://github.com/octalmage/robotjs/wiki/Syntax#screencapture)
+* Bitmap
+  * [Properties](https://github.com/octalmage/robotjs/wiki/Syntax#properties)
+  * [colorAt](https://github.com/octalmage/robotjs/wiki/Syntax#colorat)
 
 ----
 
@@ -177,7 +181,7 @@ setTimeout(function()
 
 ## `.getPixelColor(x, y)`
 
-Gets the pixel color at x, y. 
+Gets the pixel color at x, y. This function is perfect for getting a pixel or two, but if you'll be reading large portions of the screen use [screen.capture](https://github.com/octalmage/robotjs/wiki/Syntax#screencapture).
 
 **Arguments**
 * `x`
@@ -194,4 +198,60 @@ Gets the screen width and height.
 **Return**
 
 Returns an object with `.width` and `.height`.
+
+## `.screen.capture`
+
+Gets part or all of the screen. 
+
+**Arguments**
+* `x` (optional)
+* `y` (optional)
+* `height` (optional)
+* `width` (optional)
+
+If no arguments are provided, screen.capture will get the full screen. 
+
+**Return**
+
+Returns a [bitmap](https://github.com/octalmage/robotjs/wiki/Syntax#bitmap) object.
+
+# Bitmap
+
+This is an object returned by [screen.capture](https://github.com/octalmage/robotjs/wiki/Syntax#screencapture). 
+
+## Properties
+
+* `width` - The width of the bitmap.
+* `height` - The height of the bitmap.
+* `image` - The raw image (buffer).
+* `byteWidth` 
+* `bitsPerPixel`
+* `bytesPerPixel`
+
+## `.colorAt`
+
+Gets the pixel color at x, y of a bitmap. 
+
+**Arguments**
+* `x`
+* `y`
+
+**Return**
+
+Returns the hex color code of the pixel at x, y. 
+
+** Examples 
+
+```JavaScript
+var robot = require("robotjs");
+
+//Get a 100x100 screen capture starting at 0, 0. 
+var img = robot.screen.capture(0, 0, 100, 100);
+
+console.log(img.width)
+
+//Get pixel color at 50, 50.
+var hex = img.colorAt(50, 50);
+console.log(hex);
+```
 

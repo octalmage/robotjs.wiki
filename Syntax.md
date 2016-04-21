@@ -49,7 +49,7 @@ Hold down or release a key.
 **Arguments**
 
 * `key` - Accepts backspace, enter, up, down, left, right, escape, delete, home, end, pageup, pagedown, and a-z. 
-* `down` - Accepts down or up.
+* `down` - Accepts `'down'` or `'up'`.
 * `modifier` (optional) - Accepts alt, command (win), control, and shift. 
 
 ## `.typeString(string)`

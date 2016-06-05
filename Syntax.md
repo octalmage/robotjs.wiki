@@ -1,5 +1,6 @@
 # Methods
 * Keyboard
+  * [Keys](https://github.com/octalmage/robotjs/wiki/Syntax#keys)
   * [setKeyboardDelay](https://github.com/octalmage/robotjs/wiki/Syntax#setkeyboarddelayms)
   * [keyTap](https://github.com/octalmage/robotjs/wiki/Syntax#keytapkey-modifier)
   * [keyToggle](https://github.com/octalmage/robotjs/wiki/Syntax#keytogglekey-down-modifier)
@@ -26,6 +27,8 @@
 # Keyboard
 
 ## Keys
+
+`keyToggle` and `keyTap` support for following keys.
 
 **Note: The names of the letter and number keys are the same as that single letter or digit. For example: b is the "b" key and 5 is the "5" key.**
 
@@ -106,7 +109,7 @@ Press a single key.
 
 **Arguments**
 
-* `key` - Accepts backspace, enter, up, down, left, right, escape, delete, home, end, pageup, pagedown, and a-z. 
+* `key` - See [keys](https://github.com/octalmage/robotjs/wiki/Syntax#keys).
 * `modifier` (optional, string or array) - Accepts alt, command (win), control, and shift. 
 
 ## `.keyToggle(key, down, modifier)`
@@ -115,7 +118,7 @@ Hold down or release a key.
 
 **Arguments**
 
-* `key` - Accepts backspace, enter, up, down, left, right, escape, delete, home, end, pageup, pagedown, and a-z. 
+* `key` - See [keys](https://github.com/octalmage/robotjs/wiki/Syntax#keys). 
 * `down` - Accepts `'down'` or `'up'`.
 * `modifier` (optional, string or array) - Accepts alt, command (mac), control, and shift. 
 

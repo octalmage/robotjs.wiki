@@ -95,7 +95,7 @@ lights_kbd_toggle | Toggle keyboard backlight on/off | No Windows support
 lights_kbd_up | Turn up keyboard backlight brightness | No Windows support
 lights_kbd_down | Turn down keyboard backlight brightness | No Windows support
 
-**Last updated:** v0.4.4
+Up to date as of v0.4.4.
 
 ## `.setKeyboardDelay(ms)`
 

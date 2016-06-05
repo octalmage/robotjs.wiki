@@ -95,6 +95,8 @@ lights_kbd_toggle | Toggle keyboard backlight on/off | No Windows support
 lights_kbd_up | Turn up keyboard backlight brightness | No Windows support
 lights_kbd_down | Turn down keyboard backlight brightness | No Windows support
 
+**Last updated:** v0.4.4
+
 ## `.setKeyboardDelay(ms)`
 
 Sets the delay in milliseconds to sleep after a keyboard event. This is 10ms by default.
@@ -324,4 +326,3 @@ console.log(img.width)
 var hex = img.colorAt(50, 50);
 console.log(hex);
 ```
-

@@ -12,6 +12,7 @@
   * [moveMouseSmooth](https://github.com/octalmage/robotjs/wiki/Syntax#movemousesmoothx-y)
   * [mouseClick](https://github.com/octalmage/robotjs/wiki/Syntax#mouseclickbutton-double)
   * [mouseToggle](https://github.com/octalmage/robotjs/wiki/Syntax#mousetoggledown-button)
+  * [dragMouse](https://github.com/octalmage/robotjs/wiki/Syntax#dragmousex-y)
   * [getMousePos](https://github.com/octalmage/robotjs/wiki/Syntax#getmousepos)
   * [scrollMouse](https://github.com/octalmage/robotjs/wiki/Syntax#scrollmousemagnitude-direction)
 * Screen
@@ -150,7 +151,7 @@ Sets the delay in milliseconds to sleep after a mouse event. This is 10ms by def
 
 ## `.moveMouse(x, y)`
 
-Moves mouse to x, y instantly. 
+Moves mouse to x, y instantly, with the mouse button up.
 
 **Arguments**
 * `x`
@@ -167,7 +168,7 @@ robot.moveMouse(100, 100);
 
 ## `.moveMouseSmooth(x, y)`
 
-Moves mouse to x, y human like. 
+Moves mouse to x, y human like, with the mouse button up.
 
 **Arguments**
 * `x`
@@ -209,6 +210,26 @@ setTimeout(function()
     robot.mouseToggle("up");
 
 }, 2000);
+```
+
+## `.dragMouse(x, y)`
+
+Moves mouse to x, y instantly, with the mouse button held down.
+
+**Arguments**
+* `x`
+* `y`
+
+**Examples**
+
+```JavaScript
+var robot = require("robotjs");
+
+//Mouse down at 0, 0 and then drag to 100, 100 and release. 
+robot.moveMouse(0, 0);
+Robot.mouseToggle("down");
+robot.dragMouse(100, 100);
+Robot.mouseToggle("up");
 ```
 
 ## `.getMousePos()`

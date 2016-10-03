@@ -227,9 +227,9 @@ var robot = require("robotjs");
 
 //Mouse down at 0, 0 and then drag to 100, 100 and release. 
 robot.moveMouse(0, 0);
-Robot.mouseToggle("down");
+robot.mouseToggle("down");
 robot.dragMouse(100, 100);
-Robot.mouseToggle("up");
+robot.mouseToggle("up");
 ```
 
 ## `.getMousePos()`

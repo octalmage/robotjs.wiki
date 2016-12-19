@@ -2,6 +2,14 @@ Here's a list of projects using RobotJS. Please feel free to add your project be
 
 ## Projects
 
+### [PersonaTool](https://github.com/cryptedco/PersonaTool)
+
+PersonaTool is a proxy browser with automation tools based on NWJS.io and RobotJS. It has a recording button, that allows you to record clicks, scrolls and keystrokes. These recordings are saved in text files and can be played back.
+
+![Proxy Browser Screen](https://raw.githubusercontent.com/cryptedco/PersonaTool/master/screenshot-personatool.png)
+
+The tool was tested on Windows 10 (64bit) and Mac OS X Sierra. You may either download the binary releases OR build the tool from scratch. 
+
 ### [ScreenCat](https://github.com/maxogden/screencat)
 
 ScreenCat is an open source screen sharing + remote collaboration application, currently only for Mac OS. You can share your desktop with someone else while letting them share your mouse and keyboard remotely.

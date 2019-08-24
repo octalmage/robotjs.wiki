@@ -4,7 +4,7 @@ You can use this line to rebuild RobotJS for Electron:
 npm rebuild --runtime=electron --target=1.1.3 --disturl=https://atom.io/download/atom-shell --abi=48
 ```
 
-Target should be the Electron version, and abi should be the abi version of the included Node. You can check what version of Node is used in Electron by looking it up in the [releases](https://github.com/electron/electron/releases) page or by using `process.version` (see [Quick Start](https://github.com/electron/electron/blob/master/docs/tutorial/quick-start.md) for example). You can find the correct abi version [here](https://github.com/mapbox/node-pre-gyp/blob/master/lib/util/abi_crosswalk.json).
+Target should be the Electron version, and abi should be the abi version of the included Node. You can check what version of Node is used in Electron by looking it up in the [releases](https://github.com/electron/electron/releases) page or by using `process.version` (see [Quick Start](https://github.com/electron/electron/blob/master/docs/tutorial/quick-start.md) for example) or run `electron -v && electron -a`. You can find the correct abi version [here](https://github.com/mapbox/node-pre-gyp/blob/master/lib/util/abi_crosswalk.json).
 
 You can include this line in the scripts section of your package.json to build RobotJS automatically. 
 

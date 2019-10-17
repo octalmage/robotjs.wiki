@@ -6,8 +6,8 @@ Here's a list of projects using RobotJS. Please feel free to add your project be
 
 htpc-remote is a BYOD approach to controlling a PC with a focus around HTPC installations. Built on Node.js and robotjs!
 
-![Main Screen](https://raw.githubusercontent.com/fatlard1993/htpc-remote/1.x.x/img/main.png)
-![Keyboard](https://raw.githubusercontent.com/fatlard1993/htpc-remote/1.x.x/img/basic.png)
+<img src="https://raw.githubusercontent.com/fatlard1993/htpc-remote/1.x.x/img/main.png" alt="Main Screen" height="300">
+<img src="https://raw.githubusercontent.com/fatlard1993/htpc-remote/1.x.x/img/basic.png" alt="Keyboard" height="300">
 
 ### [PersonaTool](https://github.com/cryptedco/PersonaTool)
 

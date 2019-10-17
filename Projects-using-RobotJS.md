@@ -2,6 +2,13 @@ Here's a list of projects using RobotJS. Please feel free to add your project be
 
 ## Projects
 
+### [htpc-remote](https://github.com/fatlard1993/htpc-remote)
+
+htpc-remote is a BYOD approach to controlling a PC with a focus around HTPC installations. Built on Node.js and robotjs!
+
+![Main Screen](https://raw.githubusercontent.com/fatlard1993/htpc-remote/1.x.x/img/main.png)
+![Keyboard](https://raw.githubusercontent.com/fatlard1993/htpc-remote/1.x.x/img/basic.png)
+
 ### [PersonaTool](https://github.com/cryptedco/PersonaTool)
 
 PersonaTool is a proxy browser with automation tools based on NWJS.io and RobotJS. It has a recording button, that allows you to record clicks, scrolls and keystrokes. These recordings are saved in text files and can be played back.

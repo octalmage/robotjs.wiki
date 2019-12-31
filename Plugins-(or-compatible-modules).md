@@ -11,3 +11,6 @@ Global mouse listeners:
 * https://github.com/wilix-team/iohook (recommended)
 * https://github.com/ayoubserti/node-iohook
 * https://github.com/tomzx/gkm
+
+Wrappers:
+* https://github.com/Richienb/xoi

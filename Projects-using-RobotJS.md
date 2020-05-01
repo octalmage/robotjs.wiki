@@ -2,6 +2,12 @@ Here's a list of projects using RobotJS. Please feel free to add your project be
 
 ## Projects
 
+### [Twitch Plays Choice Chamber](https://github.com/jbmagination/TwitchPlaysCC)
+
+Jump, attack, and do much more! Utilizing the Twitch API, one just needs to type the commands in chat (or a sequence!) to play the game. For a game that already lets chat decide events, this allows chat to control the player too.
+
+(image placeholder)
+
 ### [htpc-remote](https://github.com/fatlard1993/htpc-remote)
 
 htpc-remote is a BYOD approach to controlling a PC with a focus around HTPC installations. Built on Node.js and robotjs!

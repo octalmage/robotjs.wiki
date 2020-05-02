@@ -2,6 +2,12 @@ Here's a list of projects using RobotJS. Please feel free to add your project be
 
 ## Projects
 
+### [simple remote pair](https://github.com/jeeanribeiro/simple-remote-pair)
+
+Simple multiplayer remote pairing web app built with RobotJS for controlling mouse/keyboard and Socket.io for sharing mouse/keyboard events and signaling to start a simple-peer connection via WebRTC to stream the host screen (needs VPN or LAN to work).
+
+<img src="https://repository-images.githubusercontent.com/258867059/57c0e180-8c67-11ea-8457-702d29e402a1">
+
 ### [Twitch Plays Choice Chamber](https://github.com/jbmagination/TwitchPlaysCC)
 
 Jump, attack, and do much more! Utilizing the Twitch API, one just needs to type the commands in chat (or a sequence!) to play the game. For a game that already lets chat decide events, this allows chat to control the player too.

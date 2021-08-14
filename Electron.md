@@ -11,3 +11,8 @@ You can include this line in the scripts section of your package.json to build R
 ```
   "rebuild": "npm rebuild --runtime=electron --target=1.1.3 --disturl=https://atom.io/download/atom-shell --abi=48"
 ```
+
+Run `npm i -D electron-rebuild` to add the electron-rebuild package (if not already installed).
+
+Run `./node_modules/.bin/electron-rebuild` to rebuild everything.
+
